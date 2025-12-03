@@ -1,0 +1,7 @@
+# Arduino / C++ файлы — используем CRLF (под Windows нормально)
+*.ino   text eol=crlf
+*.pde   text eol=crlf
+*.cpp   text eol=crlf
+*.c     text eol=crlf
+*.h     text eol=crlf
+*.hpp   text eol=crlf
